@@ -1,0 +1,15 @@
+{
+  "workerProtocolMajor": 1,
+  "workerProtocolMinor": 0,
+  "modes": [
+    "console",
+    "flutter"
+  ],
+  "dartVersion": "3.15.0-214.0.dev",
+  "dartRevision": "9c392fa519a37e2882fb0055fa5be5cd0a87e444",
+  "properties": {
+    "flutterVersion": "3.51.0-1.0.pre-578",
+    "flutterRevision": "d5cb7e766cf0f7ad1844f5ba94f3e3b6ac04d6aa",
+    "engineRevision": "d5cb7e766cf0f7ad1844f5ba94f3e3b6ac04d6aa"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "workerProtocolMajor": 1,
+  "workerProtocolMinor": 0,
+  "modes": [
+    "console"
+  ],
+  "dartVersion": "3.15.0-118.1.beta",
+  "dartRevision": "3b174b7217fe09b21da836ea623932b5f041b091",
+  "properties": {}
+}
